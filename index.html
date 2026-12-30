@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyPilot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>StudyPilot 📚</h1>
+    <p>Your personal study assistant</p>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <h2>Welcome back!</h2>
+      <p>Let's make today productive.</p>
+    </section>
+
+    <section class="stats">
+      <div class="card">
+        <h3 id="total">0</h3>
+        <p>Total tasks</p>
+      </div>
+      <div class="card">
+        <h3 id="completed">0</h3>
+        <p>Completed</p>
+      </div>
+    </section>
+
+    <section class="tasks">
+      <h2>My assignments</h2>
+
+      <form id="taskForm">
+        <input id="taskInput"
+          type="text"
+          placeholder="Enter an assignment..."
+          required>
+
+        <input id="subjectInput"
+          type="text"
+          placeholder="Subject"
+          required>
+        <input id="deadlineInput"
+  type="date">
+        <label for="priorityInput">Assignment Priority</label>
+
+<select id="priorityInput" required>
+  <option value="low">Low Priority</option>
+  <option value="medium" selected>Medium Priority</option>
+  <option value="high">High Priority</option>
+</select>
+
+        <button type="submit">Add assignment +</button>
+      </form>
+
+      <ul id="taskList"></ul>
+      <section class="planner">
+  <h2>My Study Planner 📅</h2>
+
+  <form id="studyForm">
+    <input
+      id="studySubject"
+      type="text"
+      placeholder="What subject will you study?"
+      required
+    >
+
+    <input
+      id="studyDate"
+      type="date"
+      required
+    >
+
+    <input
+      id="studyDuration"
+      type="number"
+      placeholder="Duration in minutes"
+      min="5"
+      required
+    >
+
+    <button type="submit">
+      Add Study Session +
+    </button>
+  </form>
+
+  <ul id="studyList"></ul>
+        <section class="timer-section">
+  <h2>Focus Timer ⏱️</h2>
+
+  <h1 id="timerDisplay">25:00</h1>
+
+  <div class="timer-buttons">
+    <button id="startTimer">Start</button>
+    <button id="pauseTimer">Pause</button>
+    <button id="resetTimer">Reset</button>
+  </div>
+
+  <button id="breakTimer">Start 5-Minute Break</button>
+        </section>
+        <section class="progress-section">
+  <h2>My Study Progress 📊</h2>
+
+  <p id="progressText">0% completed</p>
+
+  <div class="progress-bar">
+    <div id="progressFill"></div>
+  </div>
+
+  <p id="sessionStats">0 of 0 sessions completed</p>
+  <p id="studyTime">0 minutes planned</p>
+        </section>
+        <section class="weekly-calendar">
+  <h2>My Weekly Calendar 📅</h2>
+
+  <div class="calendar-header">
+    <button id="prevWeek">← Previous</button>
+    <h3 id="weekLabel">This Week</h3>
+    <button id="nextWeek">Next →</button>
+  </div>
+
+  <div id="calendarDays" class="calendar-days"></div>
+        </section>
+      </section>
+    </section>
+    <section class="motivation-section">
+  <h2>Daily Motivation ✨</h2>
+
+  <p id="motivationMessage">
+    Small steps lead to big achievements!
+  </p>
+
+  <button id="newMotivation">
+    New Motivation
+  </button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

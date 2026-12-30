@@ -1,0 +1,318 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f2f6fc;
+  color: #23324d;
+}
+
+header {
+  background: #3678e5;
+  color: white;
+  padding: 25px;
+  border-radius: 18px;
+}
+
+header h1 {
+  margin-top: 0;
+}
+
+.welcome {
+  margin: 25px 0;
+}
+
+.stats {
+  display: flex;
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  flex: 1;
+  text-align: center;
+}
+
+.card h3 {
+  color: #3678e5;
+  font-size: 28px;
+  margin: 5px;
+}
+
+.tasks {
+  margin-top: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, button {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #dce3ee;
+  font-size: 16px;
+}
+
+button {
+  background: #3678e5;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  background: white;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 12px;
+}
+
+li button {
+  margin: 8px 5px 0 0;
+  padding: 9px;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+.planner {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+}
+
+.planner h2 {
+  color: #3678e5;
+}
+
+.planner form {
+  margin-top: 15px;
+}
+
+.planner li {
+  border: 1px solid #e5eaf2;
+  line-height: 1.6;
+}
+.weekly-calendar {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.weekly-calendar h2 {
+  color: #3678e5;
+  margin-bottom: 20px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.calendar-header h3 {
+  font-size: 15px;
+  text-align: center;
+}
+
+.calendar-header button {
+  background: #3678e5;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.calendar-day {
+  background: #f1f5ff;
+  padding: 12px;
+  border-radius: 10px;
+  min-width: 0;
+}
+
+.calendar-day h3 {
+  color: #3678e5;
+  font-size: 14px;
+}
+
+.calendar-day p {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 700px) {
+  .calendar-days {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.calendar-day.today {
+  background: #dce8ff;
+  border: 2px solid #3678e5;
+}
+
+.calendar-day.today h3 {
+  color: #1d55b5;
+  font-weight: bold;
+}
+
+.calendar-day.today::after {
+  content: "TODAY";
+  display: inline-block;
+  margin-top: 8px;
+  background: #3678e5;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 10px;
+}
+.progress-section {
+  margin-top: 25px;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+}
+
+.progress-section h2 {
+  color: #3678e5;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: #e5eaf2;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+#progressFill {
+  width: 0%;
+  height: 100%;
+  background: #3678e5;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+.timer-section {
+  margin-top: 30px;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.timer-section h2 {
+  color: #3678e5;
+}
+
+#timerDisplay {
+  font-size: 55px;
+  color: #3678e5;
+  margin: 25px 0;
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer-section button {
+  background: #3678e5;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.timer-section button:active {
+  transform: scale(0.97);
+}
+
+#breakTimer {
+  background: #20a779;
+  margin-top: 15px;
+}
+.motivation-section {
+  margin-top: 25px;
+  padding: 25px;
+  background: #eef4ff;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.motivation-section h2 {
+  color: #3678e5;
+}
+
+#motivationMessage {
+  font-size: 17px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #344767;
+}
+
+.motivation-section button {
+  background: #3678e5;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+}
+.priority-high {
+  color: #dc3545;
+  background: #ffe5e5;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.priority-medium {
+  color: #b7791f;
+  background: #fff3cd;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.priority-low {
+  color: #198754;
+  background: #d1e7dd;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+}
